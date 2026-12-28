@@ -22,7 +22,7 @@
       "wireshark-app"
 
       # Editors and terminals
-      "cursor"
+      "grok-build-app"
       "warp"
 
       # Browsers
